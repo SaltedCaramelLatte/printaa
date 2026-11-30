@@ -28,7 +28,7 @@ export const PRICING_CONFIG = {
     printWarna: {
       id: 'print_warna',
       name: 'Print Warna',
-      price: 1000,
+      price: 500,
       unit: '/lembar',
       description: 'Cetak dokumen teks dan gambar berwarna proporsional',
     },
@@ -49,9 +49,9 @@ export const PRICING_CONFIG = {
     printHitamDiAtasSatu: {
       id: 'print_hitam',
       name: 'Print Hitam (di atas 1 lembar)',
-      price: 500,
+      price: 400,
       unit: '/lembar',
-      description: 'Cetak teks hitam putih untuk pesanan lebih dari 1 lembar',
+      description: 'Cetak teks hitam putih untuk pesanan lebih dari 1 lembar khusus Mahasiswa/i',
     },
     cetakGambar: {
       id: 'cetak_gambar',
@@ -74,7 +74,7 @@ export const PRICING_CONFIG = {
   // =========================================================================
   photo: {
     minOrder: 5,
-    minOrderNote: 'Minimal pemesanan: 5 lembar',
+    minOrderNote: 'Minimal pemesanan: 5 lembar ukuran 3x4 kebawah',
     items: {
       foto2x3: {
         id: 'foto_2x3',
@@ -100,7 +100,7 @@ export const PRICING_CONFIG = {
         size: '4x6 cm',
         price: 1500,
         unit: '/lembar',
-        minOrder: 5,
+        minOrder: 3,
         description: 'Ukuran pas foto 4x6 cm standar buku nikah dan instansi',
       },
       foto3R: {
@@ -109,7 +109,7 @@ export const PRICING_CONFIG = {
         size: '8.9 x 12.7 cm (3R)',
         price: 3000,
         unit: '/lembar',
-        minOrder: 5,
+        minOrder: 2,
         description: 'Cetak foto ukuran 3R dengan kertas foto glossy',
       },
       foto4R: {
@@ -118,7 +118,7 @@ export const PRICING_CONFIG = {
         size: '10.2 x 15.2 cm (4R)',
         price: 4000,
         unit: '/lembar',
-        minOrder: 5,
+        minOrder: 1,
         description: 'Cetak foto ukuran album 4R dengan hasil tajam',
       },
       foto5R: {
@@ -127,7 +127,7 @@ export const PRICING_CONFIG = {
         size: '12.7 x 17.8 cm (5R)',
         price: 5000,
         unit: '/lembar',
-        minOrder: 5,
+        minOrder: 1,
         description: 'Cetak foto ukuran bingkai 5R berkualitas tinggi',
       },
     },

@@ -163,7 +163,7 @@ export function CalculatorSection(): JSX.Element {
                 3. Mode Cetak & Tarif Resmi
               </label>
               <div className="space-y-2.5">
-                {(['color', 'bw', 'image', 'small_image'] as PrintMode[]).map((mode) => {
+                {(['bw', 'color', 'image', 'small_image'] as PrintMode[]).map((mode) => {
                   const conf = PRINT_MODE_CONFIG[mode];
                   const isSelected = state.printMode === mode;
                   const priceDisplay =
@@ -453,7 +453,7 @@ export function CalculatorSection(): JSX.Element {
             rows={2}
             value={state.notes}
             onChange={(e) => setState((prev) => ({ ...prev, notes: e.target.value }))}
-            placeholder="Contoh: Latar pas foto warna merah, kertas tebal 80 gram, cover jilid warna biru tua..."
+            placeholder="Contoh: Latar pas foto warna merah, cover jilid warna biru tua..."
             className="w-full p-3.5 rounded-xl border border-gray-200 text-sm font-normal text-gray-800 focus:outline-none focus:border-primary-500"
           />
         </div>
