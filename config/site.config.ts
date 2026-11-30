@@ -23,7 +23,7 @@ export const SITE_CONFIG = {
     'Print & Fotocopy AA - Jasa print dan fotocopy murah di Makassar',
 
   /** WhatsApp number for contact (format: 62812xxxxxxxx) */
-  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '6281234567890',
+  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '6285343971885',
 
   /** Organization email address */
   email: 'contact@example.com',
