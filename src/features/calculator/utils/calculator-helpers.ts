@@ -31,10 +31,10 @@ export const PRINT_MODE_CONFIG: Record<
     description: 'Tarif Rp500/lbr berlaku untuk pesanan di atas 1 lembar',
   },
   image: {
-    title: PRICING_CONFIG.print.cetakGambar.name,
-    price: PRICING_CONFIG.print.cetakGambar.price,
-    unit: PRICING_CONFIG.print.cetakGambar.unit,
-    description: PRICING_CONFIG.print.cetakGambar.description,
+    title: PRICING_CONFIG.print.cetakFullGambar.name,
+    price: PRICING_CONFIG.print.cetakFullGambar.price,
+    unit: PRICING_CONFIG.print.cetakFullGambar.unit,
+    description: PRICING_CONFIG.print.cetakFullGambar.description,
   },
   small_image: {
     title: PRICING_CONFIG.print.gambarKecil.name,

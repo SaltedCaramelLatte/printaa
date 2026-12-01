@@ -60,17 +60,17 @@ const serviceCategories: ServiceCategory[] = [
         price: formatPriceWithUnit(PRICING_CONFIG.print.printWarna.price, PRICING_CONFIG.print.printWarna.unit),
         specs: ['Warna proporsional & jelas', 'Cocok untuk materi presentasi & grafik', 'Kertas HVS A4 & F4'],
       },
-      {
-        name: PRICING_CONFIG.print.cetakGambar.name,
-        desc: PRICING_CONFIG.print.cetakGambar.description,
-        price: formatPriceWithUnit(PRICING_CONFIG.print.cetakGambar.price, PRICING_CONFIG.print.cetakGambar.unit),
-        specs: ['Resolusi gambar visual tinggi', 'Tinta tajam & presisi', 'Bagan, grafik, dan ilustrasi'],
-      },
-      {
+            {
         name: PRICING_CONFIG.print.gambarKecil.name,
         desc: PRICING_CONFIG.print.gambarKecil.description,
         price: formatPriceWithUnit(PRICING_CONFIG.print.gambarKecil.price, PRICING_CONFIG.print.gambarKecil.unit),
         specs: ['Gambar ukuran kecil pada lembaran', 'Hemat untuk tugas sekolah/kuliah', 'Teks tetap terbaca jelas'],
+      },
+      {
+        name: PRICING_CONFIG.print.cetakFullGambar.name,
+        desc: PRICING_CONFIG.print.cetakFullGambar.description,
+        price: formatPriceWithUnit(PRICING_CONFIG.print.cetakFullGambar.price, PRICING_CONFIG.print.cetakFullGambar.unit),
+        specs: ['Resolusi gambar visual tinggi', 'Tinta tajam & presisi', 'Bagan, grafik, dan ilustrasi'],
       },
       {
         name: PRICING_CONFIG.print.edit.name,
@@ -82,7 +82,7 @@ const serviceCategories: ServiceCategory[] = [
   },
   {
     title: 'Cetak Foto Digital',
-    badge: 'Min. 5 Lembar',
+    badge: 'Min. 5 Lembar untuk ukuran 3x4 kebawah',
     icon: Sparkles,
     description:
       'Layanan cetak pas foto resmi instansi dan foto kenangan dengan kertas foto glossy premium berkualitas tinggi.',

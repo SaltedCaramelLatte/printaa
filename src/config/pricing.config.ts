@@ -32,13 +32,6 @@ export const PRICING_CONFIG = {
       unit: '/lembar',
       description: 'Cetak dokumen teks dan gambar berwarna proporsional',
     },
-    gambarKecil: {
-      id: 'gambar_kecil',
-      name: 'Gambar Kecil',
-      price: 1000,
-      unit: '/lembar',
-      description: 'Cetak gambar berukuran kecil pada lembar dokumen',
-    },
     edit: {
       id: 'edit_dokumen',
       name: 'Jasa Edit Dokumen',
@@ -53,10 +46,17 @@ export const PRICING_CONFIG = {
       unit: '/lembar',
       description: 'Cetak teks hitam putih untuk pesanan lebih dari 1 lembar khusus Mahasiswa/i',
     },
-    cetakGambar: {
-      id: 'cetak_gambar',
-      name: 'Cetak Gambar',
+    gambarKecil: {
+      id: 'gambar_kecil',
+      name: 'Gambar Kecil',
       price: 1000,
+      unit: '/lembar',
+      description: 'Cetak gambar berukuran kecil pada lembar dokumen',
+    },
+    cetakFullGambar: {
+      id: 'cetak_full_gambar',
+      name: 'Cetak Full Gambar',
+      price: 1500,
       unit: '/lembar',
       description: 'Cetak grafis, gambar, atau bagan visual',
     },
@@ -73,7 +73,7 @@ export const PRICING_CONFIG = {
   // 2. CETAK FOTO (Minimal pemesanan: 5 lembar)
   // =========================================================================
   photo: {
-    minOrder: 5,
+    minOrder: 1,
     minOrderNote: 'Minimal pemesanan: 5 lembar ukuran 3x4 kebawah',
     items: {
       foto2x3: {
@@ -109,7 +109,7 @@ export const PRICING_CONFIG = {
         size: '8.9 x 12.7 cm (3R)',
         price: 3000,
         unit: '/lembar',
-        minOrder: 2,
+        minOrder: 1,
         description: 'Cetak foto ukuran 3R dengan kertas foto glossy',
       },
       foto4R: {

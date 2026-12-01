@@ -62,8 +62,8 @@ export function CalculatorSection(): JSX.Element {
         serviceType === 'photo'
           ? Math.max(PRICING_CONFIG.photo.minOrder, prev.sheetCount)
           : prev.sheetCount < 1
-          ? 10
-          : prev.sheetCount,
+            ? 10
+            : prev.sheetCount,
     }));
   };
 
@@ -80,11 +80,10 @@ export function CalculatorSection(): JSX.Element {
             <button
               type="button"
               onClick={() => handleServiceChange('print')}
-              className={`p-3.5 rounded-2xl border text-center transition-all ${
-                state.serviceType === 'print'
-                  ? 'border-primary-600 bg-primary-50/80 text-primary-900 font-semibold ring-2 ring-primary-500/20 shadow-sm'
-                  : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
-              }`}
+              className={`p-3.5 rounded-2xl border text-center transition-all ${state.serviceType === 'print'
+                ? 'border-primary-600 bg-primary-50/80 text-primary-900 font-semibold ring-2 ring-primary-500/20 shadow-sm'
+                : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
+                }`}
             >
               <Printer className="w-5 h-5 mx-auto mb-1.5 text-primary-600" />
               <span className="text-xs block">Print Dokumen</span>
@@ -93,11 +92,10 @@ export function CalculatorSection(): JSX.Element {
             <button
               type="button"
               onClick={() => handleServiceChange('photo')}
-              className={`p-3.5 rounded-2xl border text-center transition-all ${
-                state.serviceType === 'photo'
-                  ? 'border-primary-600 bg-primary-50/80 text-primary-900 font-semibold ring-2 ring-primary-500/20 shadow-sm'
-                  : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
-              }`}
+              className={`p-3.5 rounded-2xl border text-center transition-all ${state.serviceType === 'photo'
+                ? 'border-primary-600 bg-primary-50/80 text-primary-900 font-semibold ring-2 ring-primary-500/20 shadow-sm'
+                : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
+                }`}
             >
               <Sparkles className="w-5 h-5 mx-auto mb-1.5 text-primary-600" />
               <span className="text-xs block">Cetak Foto</span>
@@ -106,11 +104,10 @@ export function CalculatorSection(): JSX.Element {
             <button
               type="button"
               onClick={() => handleServiceChange('binding')}
-              className={`p-3.5 rounded-2xl border text-center transition-all ${
-                state.serviceType === 'binding'
-                  ? 'border-primary-600 bg-primary-50/80 text-primary-900 font-semibold ring-2 ring-primary-500/20 shadow-sm'
-                  : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
-              }`}
+              className={`p-3.5 rounded-2xl border text-center transition-all ${state.serviceType === 'binding'
+                ? 'border-primary-600 bg-primary-50/80 text-primary-900 font-semibold ring-2 ring-primary-500/20 shadow-sm'
+                : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
+                }`}
             >
               <BookOpen className="w-5 h-5 mx-auto mb-1.5 text-primary-600" />
               <span className="text-xs block">Jilid Saja</span>
@@ -119,11 +116,10 @@ export function CalculatorSection(): JSX.Element {
             <button
               type="button"
               onClick={() => handleServiceChange('photocopy')}
-              className={`p-3.5 rounded-2xl border text-center transition-all ${
-                state.serviceType === 'photocopy'
-                  ? 'border-primary-600 bg-primary-50/80 text-primary-900 font-semibold ring-2 ring-primary-500/20 shadow-sm'
-                  : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
-              }`}
+              className={`p-3.5 rounded-2xl border text-center transition-all ${state.serviceType === 'photocopy'
+                ? 'border-primary-600 bg-primary-50/80 text-primary-900 font-semibold ring-2 ring-primary-500/20 shadow-sm'
+                : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
+                }`}
             >
               <Copy className="w-5 h-5 mx-auto mb-1.5 text-primary-600" />
               <span className="text-xs block">Fotokopi</span>
@@ -145,11 +141,10 @@ export function CalculatorSection(): JSX.Element {
                     key={size}
                     type="button"
                     onClick={() => setState((prev) => ({ ...prev, paperSize: size }))}
-                    className={`py-3 px-4 rounded-xl border text-sm transition-all ${
-                      state.paperSize === size
-                        ? 'border-primary-600 bg-primary-50 text-primary-900 font-bold'
-                        : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
-                    }`}
+                    className={`py-3 px-4 rounded-xl border text-sm transition-all ${state.paperSize === size
+                      ? 'border-primary-600 bg-primary-50 text-primary-900 font-bold'
+                      : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
+                      }`}
                   >
                     Kertas {size}
                   </button>
@@ -163,7 +158,7 @@ export function CalculatorSection(): JSX.Element {
                 3. Mode Cetak & Tarif Resmi
               </label>
               <div className="space-y-2.5">
-                {(['bw', 'color', 'image', 'small_image'] as PrintMode[]).map((mode) => {
+                {(['bw', 'color', 'small_image', 'image'] as PrintMode[]).map((mode) => {
                   const conf = PRINT_MODE_CONFIG[mode];
                   const isSelected = state.printMode === mode;
                   const priceDisplay =
@@ -176,11 +171,10 @@ export function CalculatorSection(): JSX.Element {
                       key={mode}
                       type="button"
                       onClick={() => setState((prev) => ({ ...prev, printMode: mode }))}
-                      className={`w-full p-3.5 rounded-xl border text-left flex items-center justify-between transition-all ${
-                        isSelected
-                          ? 'border-primary-600 bg-primary-50/70 text-primary-900 font-semibold ring-1 ring-primary-500/20'
-                          : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
-                      }`}
+                      className={`w-full p-3.5 rounded-xl border text-left flex items-center justify-between transition-all ${isSelected
+                        ? 'border-primary-600 bg-primary-50/70 text-primary-900 font-semibold ring-1 ring-primary-500/20'
+                        : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
+                        }`}
                     >
                       <div>
                         <span className="text-sm block">{conf.title}</span>
@@ -197,11 +191,10 @@ export function CalculatorSection(): JSX.Element {
             <div>
               <label
                 onClick={() => setState((prev) => ({ ...prev, withEdit: !prev.withEdit }))}
-                className={`p-3.5 rounded-xl border flex items-center justify-between cursor-pointer transition-all ${
-                  state.withEdit
-                    ? 'border-primary-600 bg-primary-50/70 text-primary-900'
-                    : 'border-gray-200 hover:border-gray-300 bg-white'
-                }`}
+                className={`p-3.5 rounded-xl border flex items-center justify-between cursor-pointer transition-all ${state.withEdit
+                  ? 'border-primary-600 bg-primary-50/70 text-primary-900'
+                  : 'border-gray-200 hover:border-gray-300 bg-white'
+                  }`}
               >
                 <div className="flex items-center gap-3">
                   <input
@@ -266,11 +259,10 @@ export function CalculatorSection(): JSX.Element {
                     key={key}
                     type="button"
                     onClick={() => setState((prev) => ({ ...prev, photoSize: key }))}
-                    className={`p-3.5 rounded-2xl border text-left transition-all ${
-                      isSelected
-                        ? 'border-primary-600 bg-primary-50/70 text-primary-900 ring-2 ring-primary-500/20'
-                        : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white'
-                    }`}
+                    className={`p-3.5 rounded-2xl border text-left transition-all ${isSelected
+                      ? 'border-primary-600 bg-primary-50/70 text-primary-900 ring-2 ring-primary-500/20'
+                      : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white'
+                      }`}
                   >
                     <span className="text-sm font-semibold block">{item.name}</span>
                     <span className="text-xs text-gray-500 block mb-1">{item.size}</span>
@@ -294,11 +286,10 @@ export function CalculatorSection(): JSX.Element {
               <button
                 type="button"
                 onClick={() => setState((prev) => ({ ...prev, bindingType: 'jilid_warna' }))}
-                className={`w-full p-3.5 rounded-xl border text-left flex items-center justify-between transition-all ${
-                  state.bindingType === 'jilid_warna'
-                    ? 'border-primary-600 bg-primary-50/70 text-primary-900 font-semibold'
-                    : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
-                }`}
+                className={`w-full p-3.5 rounded-xl border text-left flex items-center justify-between transition-all ${state.bindingType === 'jilid_warna'
+                  ? 'border-primary-600 bg-primary-50/70 text-primary-900 font-semibold'
+                  : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
+                  }`}
               >
                 <div>
                   <span className="text-sm block">{PRICING_CONFIG.print.jilidWarna.name} (Mika + Bufalo)</span>
@@ -312,11 +303,10 @@ export function CalculatorSection(): JSX.Element {
               <button
                 type="button"
                 onClick={() => setState((prev) => ({ ...prev, bindingType: 'spiral' }))}
-                className={`w-full p-3.5 rounded-xl border text-left flex items-center justify-between transition-all ${
-                  state.bindingType === 'spiral'
-                    ? 'border-primary-600 bg-primary-50/70 text-primary-900 font-semibold'
-                    : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
-                }`}
+                className={`w-full p-3.5 rounded-xl border text-left flex items-center justify-between transition-all ${state.bindingType === 'spiral'
+                  ? 'border-primary-600 bg-primary-50/70 text-primary-900 font-semibold'
+                  : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
+                  }`}
               >
                 <div>
                   <span className="text-sm block">Jilid Spiral Kawat / Plastik</span>
@@ -328,11 +318,10 @@ export function CalculatorSection(): JSX.Element {
               <button
                 type="button"
                 onClick={() => setState((prev) => ({ ...prev, bindingType: 'hardcover' }))}
-                className={`w-full p-3.5 rounded-xl border text-left flex items-center justify-between transition-all ${
-                  state.bindingType === 'hardcover'
-                    ? 'border-primary-600 bg-primary-50/70 text-primary-900 font-semibold'
-                    : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
-                }`}
+                className={`w-full p-3.5 rounded-xl border text-left flex items-center justify-between transition-all ${state.bindingType === 'hardcover'
+                  ? 'border-primary-600 bg-primary-50/70 text-primary-900 font-semibold'
+                  : 'border-gray-200 hover:border-gray-300 text-gray-700 bg-white font-medium'
+                  }`}
               >
                 <div>
                   <span className="text-sm block">Jilid Hard Cover Skripsi / Tesis</span>
@@ -365,7 +354,7 @@ export function CalculatorSection(): JSX.Element {
                 {state.serviceType === 'photo' ? 'Jumlah Lembar Foto' : 'Jumlah Lembar Dokumen'}
               </label>
               {state.serviceType === 'photo' && (
-                <span className="text-[11px] font-bold text-amber-700">Min. 5 Lembar</span>
+                <span className="text-[11px] font-bold text-amber-700">-</span>
               )}
             </div>
             <div className="flex items-center border border-gray-200 rounded-xl overflow-hidden bg-white">
@@ -374,7 +363,7 @@ export function CalculatorSection(): JSX.Element {
                 onClick={() =>
                   setState((prev) => ({
                     ...prev,
-                    sheetCount: Math.max(prev.serviceType === 'photo' ? 5 : 1, prev.sheetCount - 1),
+                    sheetCount: Math.max(prev.serviceType === 'photo' ? 1 : 1, prev.sheetCount - 1),
                   }))
                 }
                 className="px-3.5 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold text-base transition-colors"
@@ -384,7 +373,7 @@ export function CalculatorSection(): JSX.Element {
               </button>
               <input
                 type="number"
-                min={state.serviceType === 'photo' ? 5 : 1}
+                min={1}
                 value={state.sheetCount}
                 onChange={(e) => {
                   const val = parseInt(e.target.value) || 1;
